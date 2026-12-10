@@ -7,7 +7,7 @@
 
   <br/><br/>
 
-  <sub>✦ . 　⁺ 　 . ✦ 　₊˚⊹♡  Welcome to my coding space  ♡⊹˚₊　 ✦ . 　⁺ 　 . ✦</sub>
+  <sub>✦ . 　⁺ 　 . ✦ 　₊˚⊹♡  Fakiah · Computer Science student at UiTM Machang  ♡⊹˚₊　 ✦ . 　⁺ 　 . ✦</sub>
 
   <!-- ₊˚⊹♡ ANIMATED TYPING INTRODUCTION ♡⊹˚₊ -->
   <p align="center">
@@ -35,6 +35,40 @@
   <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
 
 </div>
+
+## ₊˚⊹♡ 📂 Featured Projects ♡⊹˚₊
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 Masmed Parcel Hub</h3>
+      <a href="https://github.com/fakiah03/masmed_parcel_hub">
+        <img src="./assets/masmed-parcel-dashboard.png" alt="Masmed Parcel Hub staff dashboard with parcel status, locker availability, and collection actions" width="100%" />
+      </a>
+      <p>Helps campus staff register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
+      <a href="https://github.com/fakiah03/masmed_parcel_hub">View Code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Dreambound Bookstore</h3>
+      <a href="https://github.com/fakiah03/dreambound-bookstore">
+        <img src="./assets/dreambound-bookstore.png" alt="Dreambound Bookstore homepage with a browse button and featured books" width="100%" />
+      </a>
+      <p>Lets readers browse books and place orders, with a dashboard for managing the catalog, customers, and orders.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
+      <a href="https://github.com/fakiah03/dreambound-bookstore">View Code ↗</a>
+    </td>
+  </tr>
+</table>
+
+<sub>✨ More projects · <a href="https://github.com/fakiah03/english-flashcard">English Flashcard</a> · <a href="https://github.com/fakiah03/todo-app">TaskMaster To-Do</a></sub>
+
+### 🌷 Internship Projects
+
+- **Customer Management / CRM** — Assisted with Excel-to-MySQL data migration using Python and explored customer follow-up workflows.
+- **Homestay Booking System** — Worked with booking interfaces and explored how a local payment gateway fits into the checkout flow.
+
+<img src="./assets/divider-sparkle.svg" alt="" width="100%" />
 
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
 <!--                           🌷 5. ABOUT ME SECTION                          -->
@@ -74,27 +108,6 @@
 <br/>
 
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                     💜 6. DEVELOPER INFORMATION CARDS                     -->
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <h3>✦ . 　⁺ 　 . ✦ 　Developer Snapshot　 ✦ . 　⁺ 　 . ✦</h3>
-
-  <p align="center">
-    <img src="https://img.shields.io/badge/💻_Role-Aspiring_Software_Developer-7C3AED?style=for-the-badge&labelColor=29243A" alt="Aspiring Software Developer" />
-    <img src="https://img.shields.io/badge/🌷_Focus-Web_Development-A78BFA?style=for-the-badge&labelColor=29243A" alt="Web Development" />
-    <img src="https://img.shields.io/badge/🗄️_Data-Database_%26_SQL-C8B6F0?style=for-the-badge&labelColor=29243A" alt="Database and SQL" />
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/badge/🤖_Workflows-Automation-A78BFA?style=for-the-badge&labelColor=29243A" alt="Automation" />
-    <img src="https://img.shields.io/badge/📚_Mindset-Currently_Learning-C8B6F0?style=for-the-badge&labelColor=29243A" alt="Currently Learning" />
-    <img src="https://img.shields.io/badge/✨_Status-Open_to_Opportunities-FFF0F6?style=for-the-badge&labelColor=7C3AED" alt="Open to Opportunities" />
-  </p>
-
-  <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
-</div>
-
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
 <!--                           🛠️ 7. TECH STACK                                -->
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
 
@@ -107,53 +120,6 @@
   <p align="center">
     <img src="https://skillicons.dev/icons?i=php,js,py,html,css,mysql,git,github,vscode,postman&theme=dark&perline=10" alt="Fakiah's Tech Stack Icons" />
   </p>
-
-  <br/>
-
-  <table>
-    <tr>
-      <th align="center">💜 Category</th>
-      <th align="center">🌷 Technologies &amp; Environment</th>
-    </tr>
-    <tr>
-      <td align="center"><b>Programming Languages</b></td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/PHP-7C3AED?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP" />
-        <img src="https://img.shields.io/badge/JavaScript-A78BFA?style=flat-square&logo=javascript&logoColor=29243A" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Python-C8B6F0?style=flat-square&logo=python&logoColor=29243A" alt="Python" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Frontend</b></td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/HTML5-7C3AED?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-A78BFA?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-C8B6F0?style=flat-square&logo=javascript&logoColor=29243A" alt="JavaScript" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Backend</b></td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/PHP-7C3AED?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Database</b></td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/MySQL-7C3AED?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Tools &amp; Environment</b></td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Git-29243A?style=flat-square&logo=git&logoColor=A78BFA" alt="Git" />
-        <img src="https://img.shields.io/badge/GitHub-7C3AED?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-        <img src="https://img.shields.io/badge/VS_Code-A78BFA?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
-        <img src="https://img.shields.io/badge/Laragon-C8B6F0?style=flat-square&logo=laragon&logoColor=29243A" alt="Laragon" />
-        <img src="https://img.shields.io/badge/Postman-EDE4FF?style=flat-square&logo=postman&logoColor=7C3AED" alt="Postman" />
-      </td>
-    </tr>
-  </table>
 
 </div>
 
@@ -207,117 +173,6 @@
     </tr>
   </table>
 
-  <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
-</div>
-
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                        📂 9. FEATURED PROJECTS                            -->
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <h2>₊˚⊹♡ 📂 Featured Projects ♡⊹˚₊</h2>
-  <sub>୨୧ Little digital creations crafted with care ୨୧</sub>
-</div>
-
-<br/>
-
-<table>
-  <tr>
-    <!-- Project 1: Online Bookstore System -->
-    <td width="50%" valign="top">
-      <h3 align="center">📚 Online Bookstore System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Status-Completed-EDE4FF?style=flat-square&labelColor=7C3AED" alt="Status: Completed" />
-        <img src="https://img.shields.io/badge/Type-Web_Application-FFF0F6?style=flat-square&labelColor=29243A" alt="Web Application" />
-      </p>
-      <p>
-        A web application for managing books, customers, orders and bookstore operations—featuring a catalog browser, shopping cart workflow, and management dashboard.
-      </p>
-      <p>
-        <b>✨ Tech Stack:</b><br/>
-        <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/fakiah03/dreambound-bookstore">
-          <img src="https://img.shields.io/badge/💜_View_Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Online Bookstore Repository" />
-        </a>
-      </p>
-    </td>
-    <!-- Project 2: Masmed Hub Parcel Management System -->
-    <td width="50%" valign="top">
-      <h3 align="center">📦 Masmed Hub Parcel Management System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Status-Completed-EDE4FF?style=flat-square&labelColor=7C3AED" alt="Status: Completed" />
-        <img src="https://img.shields.io/badge/Type-Campus_System-FFF0F6?style=flat-square&labelColor=29243A" alt="Campus System" />
-      </p>
-      <p>
-        A parcel management system designed to improve parcel tracking, record management and collection processes for campus parcel operations, reducing manual logbooks.
-      </p>
-      <p>
-        <b>✨ Tech Stack:</b><br/>
-        <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/fakiah03/masmed_parcel_hub">
-          <img src="https://img.shields.io/badge/💜_View_Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Masmed Parcel Hub Repository" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <!-- Project 3: Customer Management / CRM System -->
-    <td width="50%" valign="top">
-      <h3 align="center">🗂️ Customer Management / CRM System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Status-Internship_Project-EDE4FF?style=flat-square&labelColor=7C3AED" alt="Status: Internship Project" />
-        <img src="https://img.shields.io/badge/Type-CRM_%26_Database-FFF0F6?style=flat-square&labelColor=29243A" alt="CRM and Database" />
-      </p>
-      <p>
-        A customer management system focusing on customer records, database organization, membership tracking and automated follow-up workflows built to support team operations.
-      </p>
-      <p>
-        <b>✨ Tech Stack:</b><br/>
-        <code>PHP</code> <code>Python</code> <code>MySQL</code> <code>HTML5</code> <code>CSS3</code>
-      </p>
-      <p align="center">
-        <!-- Replace [YOUR_CRM_REPO_URL] with your public repo URL if published -->
-        <a href="https://github.com/fakiah03">
-          <img src="https://img.shields.io/badge/🌷_Repository_Placeholder-A78BFA?style=for-the-badge&logo=github&logoColor=29243A" alt="CRM System Repository Placeholder" />
-        </a>
-      </p>
-    </td>
-    <!-- Project 4: Homestay Booking System -->
-    <td width="50%" valign="top">
-      <h3 align="center">🏡 Homestay Booking System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Status-Internship_Project-EDE4FF?style=flat-square&labelColor=7C3AED" alt="Status: Internship Project" />
-        <img src="https://img.shields.io/badge/Type-Booking_Platform-FFF0F6?style=flat-square&labelColor=29243A" alt="Booking Platform" />
-      </p>
-      <p>
-        A booking platform featuring accommodation details, reservation management, interactive date selection and online checkout booking workflows.
-      </p>
-      <p>
-        <b>✨ Tech Stack:</b><br/>
-        <code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code>
-      </p>
-      <p align="center">
-        <!-- Replace [YOUR_HOMESTAY_REPO_URL] with your public repo URL if published -->
-        <a href="https://github.com/fakiah03">
-          <img src="https://img.shields.io/badge/🌷_Repository_Placeholder-A78BFA?style=for-the-badge&logo=github&logoColor=29243A" alt="Homestay Booking Repository Placeholder" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <sub>
-    ✨ <b>More little experiments on my GitHub:</b>
-    <a href="https://github.com/fakiah03/english-flashcard">English Flashcard Website</a> •
-    <a href="https://github.com/fakiah03/todo-app">TaskMaster To-Do App</a>
-  </sub>
-
-  <br/><br/>
   <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
 </div>
 
@@ -408,30 +263,6 @@
 </div>
 
 <br/>
-
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                    ⏱️ 14. CODING ACTIVITY (OPTIONAL)                      -->
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-
-<details>
-  <summary align="center"><b>₊˚⊹♡ ⏱️ Click to view Optional WakaTime / Coding Activity Setup Notes ♡⊹˚₊</b></summary>
-  <br/>
-  <blockquote>
-    <p>
-      <b>How to enable live WakaTime coding activity cards (Optional):</b><br/>
-      1. Create a free account at <a href="https://wakatime.com">wakatime.com</a> and install the WakaTime extension in VS Code.<br/>
-      2. In your WakaTime profile settings, enable <i>"Display code time publicly"</i>.<br/>
-      3. Replace <code>[YOUR_WAKATIME_USERNAME]</code> in the badge below (never paste your private WakaTime API key inside your public README!):
-    </p>
-    <p align="center">
-      <code>https://github-readme-stats.vercel.app/api/wakatime?username=[YOUR_WAKATIME_USERNAME]&amp;bg_color=29243A&amp;title_color=EDE4FF&amp;text_color=C8B6F0&amp;icon_color=A78BFA&amp;border_color=7C3AED</code>
-    </p>
-  </blockquote>
-</details>
-
-<div align="center">
-  <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
-</div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
 <!--                      💌 15. SOCIAL & CONTACT SECTION                      -->
