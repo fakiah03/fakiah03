@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="314" viewBox="0 0 480 314" role="img" aria-labelledby="title">
+  <title id="title">Masmed Parcel Hub</title>
+  <rect x="2" y="2" width="476" height="310" rx="15" fill="#191123" stroke="#8f6da7" stroke-width="3"/>
+  <path d="M15 22h450v138H15z" fill="#30203f"/>
+  <path d="M16 124h38v-11h44v14h45v-9h50v15h70v-8h45v-12h39v12h45v-13h42v12h30v36H16z" fill="#513462"/>
+  <path d="M33 52h3v3h-3zm52 34h4v4h-4zm47-50h3v3h-3zm210 38h4v4h-4zm87 18h3v3h-3z" fill="#e3b5fd"/>
+  <path d="M395 39h24v6h8v23h-8v7h-24v-7h-7V45h7z" fill="#deb2fa"/>
+  <path d="M165 55h150v94H165z" fill="#b886e5"/><path d="M173 62h134v80H173z" fill="#23152f"/><path d="M185 72h49v28h-49zm61 0h49v28h-49zm-61 38h49v22h-49zm61 0h49v22h-49z" fill="#77529b"/><path d="M194 81h24v10h-24zm61 38h28v5h-28z" fill="#e8bbff"/>
+  <path d="M15 160h450" stroke="#705287"/>
+  <text x="23" y="201" fill="#fbf0ff" font-family="system-ui,sans-serif" font-size="25" font-weight="bold">Masmed Parcel Hub</text>
+  <text x="23" y="230" fill="#dcc6e9" font-family="system-ui,sans-serif" font-size="17">Campus parcel tracking and QR pickups</text>
+  <text x="23" y="256" fill="#c8a0eb" font-family="monospace" font-size="15">PHP · MySQL · JavaScript</text>
+  <rect x="23" y="270" width="135" height="28" rx="6" fill="#d9b0f9"/>
+  <text x="90" y="289" text-anchor="middle" fill="#24152e" font-family="system-ui,sans-serif" font-size="14" font-weight="bold">View Code ↗</text>
+</svg>

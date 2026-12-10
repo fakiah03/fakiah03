@@ -1,156 +1,55 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Siti Norufakiah · Computer Science student at UiTM Machang" width="100%" />
-
-  <h3>I build web apps for everyday workflows.</h3>
-  <p>I enjoy building full-stack systems, designing MySQL databases, and using Python to automate repetitive work.</p>
-
+  <img src="./assets/profile-banner.svg" width="100%" alt="Siti Norufakiah · Computer Science at UiTM Machang · Web Development, Databases, Python Automation" />
   <p>
-    <a href="https://fakiah03.github.io/"><img src="https://img.shields.io/badge/Explore_my_portfolio-%E2%86%97-DBC5FF?style=for-the-badge&amp;labelColor=DBC5FF" alt="Explore my portfolio" /></a>
+    <img src="https://img.shields.io/badge/Computer_Science-UiTM_Machang-C29AE6?style=flat-square&amp;labelColor=251831" alt="Computer Science at UiTM Machang" />
+    <img src="https://img.shields.io/badge/Focus-Full--Stack_Web_Development-C29AE6?style=flat-square&amp;labelColor=251831" alt="Focus: Full-stack web development" />
   </p>
-  <p><a href="https://linkedin.com/in/siti-norufakiah">LinkedIn</a> · <a href="mailto:fakiahadnan@gmail.com">Email</a></p>
-</div>
-
----
-
-## ₊˚⊹♡ 📂 Featured Projects ♡⊹˚₊
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📦 Masmed Parcel Hub</h3>
-      <a href="https://github.com/fakiah03/masmed_parcel_hub">
-        <img src="./assets/masmed-parcel-dashboard.png" alt="Masmed Parcel Hub staff dashboard with parcel status, locker availability, and collection actions" width="100%" />
-      </a>
-      <p>Helps campus staff register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
-      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
-      <a href="https://github.com/fakiah03/masmed_parcel_hub">View Code ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 Dreambound Bookstore</h3>
-      <a href="https://github.com/fakiah03/dreambound-bookstore">
-        <img src="./assets/dreambound-bookstore.png" alt="Dreambound Bookstore homepage with a browse button and featured books" width="100%" />
-      </a>
-      <p>Lets readers browse books and place orders, with a dashboard for managing the catalog, customers, and orders.</p>
-      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
-      <a href="https://github.com/fakiah03/dreambound-bookstore">View Code ↗</a>
-    </td>
-  </tr>
-</table>
-
-<sub>✨ More projects · <a href="https://github.com/fakiah03/english-flashcard">English Flashcard</a> · <a href="https://github.com/fakiah03/todo-app">TaskMaster To-Do</a></sub>
-
-### 🌷 Internship Projects
-
-- **Customer Management / CRM** — Assisted with Excel-to-MySQL data migration using Python and explored customer follow-up workflows.
-- **Homestay Booking System** — Worked with booking interfaces and explored how a local payment gateway fits into the checkout flow.
-
-<img src="./assets/divider-sparkle.svg" alt="" width="100%" />
-
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                           🌷 5. ABOUT ME SECTION                          -->
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <h2>₊˚⊹♡ 🌷 About Me ♡⊹˚₊</h2>
-  <sub>୨୧ ────── ୨୧ ────── ୨୧</sub>
-</div>
-
-<br/>
-
-<table>
-  <tr>
-    <td width="28%" align="center" valign="middle">
-      <img src="./assets/lavender-coding-mascot.jpg" alt="Cute Lavender Coding Cat Mascot" width="210" style="border-radius: 50%;" />
-      <br/><br/>
-      <sub><b>✦ Fakiah's Coding Buddy ✦</b></sub>
-      <br/>
-      <sub><i>“fueled by curiosity &amp; cozy playlists ♡”</i></sub>
-    </td>
-    <td width="72%" valign="middle">
-      <h3>Hi there, I'm Siti Norufakiah (Fakiah)! 👋🏻💜</h3>
-      <p>
-        I'm a <b>Computer Science Diploma student at UiTM Machang</b> and an aspiring software developer who loves turning thoughtful ideas into clean, helpful digital systems.
-      </p>
-      <ul>
-        <li>🌷 <b>Why I Love Coding:</b> I enjoy the process of solving real everyday problems—whether it's building an organized web platform, structuring a relational database, or automating repetitive tasks.</li>
-        <li>☁️ <b>My Learning Journey:</b> Step by step, I am strengthening my foundation in full-stack web development (<b>PHP, JavaScript, HTML/CSS</b>), database management (<b>MySQL</b>), and data/workflow automation (<b>Python</b>).</li>
-        <li>🗄️ <b>Hands-On Curiosity:</b> From classroom systems to my internship experience assisting with data migration, CRM workflows, and booking websites, I treat every project as a chance to learn something new.</li>
-        <li>✨ <b>Career Aspiration:</b> My goal is to grow into a reliable, well-rounded <b>Software Developer</b> who builds user-friendly applications that make people's work and lives easier.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                           🛠️ 7. TECH STACK                                -->
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <h2>₊˚⊹♡ 🧸 My Tech Stack &amp; Tools ♡⊹˚₊</h2>
-  <sub>୨୧ Technologies &amp; tools I use to build my projects ୨୧</sub>
-  <br/><br/>
-
-  <!-- Skill Icons Bar -->
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=php,js,py,html,css,mysql,git,github,vscode,postman&theme=dark&perline=10" alt="Fakiah's Tech Stack Icons" />
+  <p>
+    <a href="https://fakiah03.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore-D9B0F9?style=flat-square&amp;labelColor=251831" alt="Explore my portfolio" /></a>
+    <a href="https://linkedin.com/in/siti-norufakiah"><img src="https://img.shields.io/badge/LinkedIn-Connect-C29AE6?style=flat-square&amp;labelColor=251831" alt="Connect on LinkedIn" /></a>
+    <a href="mailto:fakiahadnan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-C29AE6?style=flat-square&amp;labelColor=251831" alt="Contact me by email" /></a>
   </p>
-
 </div>
 
-<br/>
+## ✦ About Me
 
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                     🌱 8. CURRENTLY LEARNING SECTION                      -->
-<!-- ══════════════════════════════════════════════════════════════════════════ -->
+I'm Siti Norufakiah, a Computer Science Diploma student at UiTM Machang. I build web apps for everyday workflows, from campus parcel collection to browsing and ordering books.
 
-<div align="center">
-  <h2>₊˚⊹♡ 🌱 Currently Exploring ♡⊹˚₊</h2>
-  <sub>୨୧ Little topics in my study notebook right now ୨୧</sub>
-  <br/><br/>
+I enjoy designing MySQL databases and using Python to automate repetitive work. During my internship, I helped migrate Excel data to MySQL and explored CRM follow-ups and checkout flows for a homestay booking platform.
 
-  <table>
-    <tr>
-      <td width="25%" align="center">
-        <b>🌷 Full-Stack Web Dev</b><br/>
-        <sub>Building responsive interfaces &amp; clean server logic</sub>
-      </td>
-      <td width="25%" align="center">
-        <b>🐘 PHP &amp; MySQL</b><br/>
-        <sub>CRUD workflows, authentication &amp; relational queries</sub>
-      </td>
-      <td width="25%" align="center">
-        <b>✨ JavaScript</b><br/>
-        <sub>DOM interactivity, Fetch API &amp; dynamic UI states</sub>
-      </td>
-      <td width="25%" align="center">
-        <b>🐍 Python Automation</b><br/>
-        <sub>Data cleaning, ETL scripts &amp; spreadsheet migration</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="25%" align="center">
-        <b>🗄️ Database Design</b><br/>
-        <sub>Schema normalization, indexing &amp; clean data modeling</sub>
-      </td>
-      <td width="25%" align="center">
-        <b>🧪 Software Testing</b><br/>
-        <sub>Debugging, edge-case checks &amp; functional verification</sub>
-      </td>
-      <td width="25%" align="center">
-        <b>🔗 API Integration</b><br/>
-        <sub>Connecting REST endpoints &amp; local payment gateways</sub>
-      </td>
-      <td width="25%" align="center">
-        <b>⚙️ System Development</b><br/>
-        <sub>Translating real operational needs into working web apps</sub>
-      </td>
-    </tr>
-  </table>
+## 🛠 Tech Stack
 
-  <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
-</div>
+### Languages & Web
+
+<img src="https://skillicons.dev/icons?i=php,js,py,html,css&amp;theme=dark" alt="PHP, JavaScript, Python, HTML and CSS" />
+
+### Databases & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman&amp;theme=dark" alt="MySQL, Git, GitHub, VS Code and Postman" />
+
+**Currently exploring** · Database design · REST APIs · Software testing
+
+## 📂 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/fakiah03/masmed_parcel_hub"><img src="./assets/project-masmed.svg" width="48%" alt="View Masmed Parcel Hub code · Campus parcel tracking and QR pickups · PHP, MySQL, JavaScript" /></a>
+  <a href="https://github.com/fakiah03/dreambound-bookstore"><img src="./assets/project-dreambound.svg" width="48%" alt="View Dreambound Bookstore code · Book catalog, shopping cart, and order tools · PHP, MySQL, JavaScript" /></a>
+</p>
+
+<details>
+  <summary><strong>📦 Masmed Parcel Hub · Staff dashboard</strong></summary>
+  <p>Staff can register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
+  <img src="./assets/masmed-parcel-dashboard.png" alt="Masmed Parcel Hub staff dashboard" width="100%" />
+</details>
+
+<details>
+  <summary><strong>📚 Dreambound Bookstore · Storefront</strong></summary>
+  <p>Readers can browse books and place orders. The management dashboard handles the catalog, customers, and orders.</p>
+  <img src="./assets/dreambound-bookstore.png" alt="Dreambound Bookstore homepage" width="100%" />
+</details>
+
+[English Flashcard](https://github.com/fakiah03/english-flashcard) · [TaskMaster To-Do](https://github.com/fakiah03/todo-app)
+
 
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
 <!--                  📊 10. GITHUB STATISTICS & 11. ACTIVITY                  -->

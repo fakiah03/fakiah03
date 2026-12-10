@@ -1,32 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title description">
-  <title id="title">Siti Norufakiah</title>
-  <desc id="description">Computer Science student at UiTM Machang. Web development, databases, and automation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" aria-labelledby="title">
+  <title id="title">Siti Norufakiah · Computer Science at UiTM Machang</title>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#161223"/>
-      <stop offset="1" stop-color="#251738"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#b79afa" opacity=".18"/>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#160f24"/><stop offset="1" stop-color="#372046"/></linearGradient>
+    <pattern id="stars" width="135" height="82" patternUnits="userSpaceOnUse">
+      <path d="M12 27h3v3h-3zM55 65h2v2h-2zM92 12h2v2h-2zM119 48h3v3h-3z" fill="#dbb5fa" opacity=".5"/>
+    </pattern>
+    <pattern id="windows" width="19" height="16" patternUnits="userSpaceOnUse">
+      <path d="M5 5h4v5H5z" fill="#bc8ce4" opacity=".6"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="958" height="258" rx="23" fill="url(#background)" stroke="#57436f" stroke-width="2"/>
-  <rect x="2" y="2" width="956" height="256" rx="22" fill="url(#dots)"/>
-  <path d="M54 47h50" stroke="#c8aaff" stroke-width="4" stroke-linecap="round"/>
-  <text x="52" y="85" fill="#d3bcff" font-family="monospace" font-size="17" letter-spacing="2">@FAKIAH03</text>
-  <text x="49" y="151" fill="#faf5ff" font-family="system-ui, sans-serif" font-weight="750" font-size="62">Siti Norufakiah</text>
-  <text x="53" y="190" fill="#e0d4ee" font-family="system-ui, sans-serif" font-size="24">Computer Science · UiTM Machang</text>
-  <text x="53" y="225" fill="#cfb5f5" font-family="monospace" font-size="16">Web development / Databases / Automation</text>
-  <g transform="translate(669 63)">
-    <rect width="234" height="140" rx="15" fill="#191325" stroke="#715791"/>
-    <path d="M0 34h234" stroke="#513b69"/>
-    <circle cx="18" cy="17" r="3.5" fill="#f3bddf"/>
-    <circle cx="32" cy="17" r="3.5" fill="#c9a8fd"/>
-    <circle cx="46" cy="17" r="3.5" fill="#9f88ce"/>
-    <g font-family="monospace" font-size="19">
-      <text x="19" y="66" fill="#d3bcff">$ stack</text>
-      <text x="19" y="96" fill="#faf5ff">PHP · MySQL</text>
-      <text x="19" y="121" fill="#faf5ff">JavaScript · Python</text>
-    </g>
+  <rect width="960" height="306" rx="12" fill="url(#sky)"/>
+  <rect x="9" y="9" width="942" height="288" rx="7" fill="url(#stars)" stroke="#9870ac" stroke-width="2"/>
+  <path d="M18 38V18h20m884 0h20v20M18 268v20h20m884 0h20v-20" fill="none" stroke="#ecc3ff" stroke-width="3"/>
+  <path d="M867 41h-14V30h-16v-6h-22v9h-16v12h-10v28h9v13h15v9h25V82h14V67h15z" fill="#edc8ff"/>
+  <path d="M824 41h12v12h-12zm-20 20h9v10h-9zm31 9h10v8h-10z" fill="#b98cdb"/>
+  <path d="M763 87h22V77h27v7h31v10h38v8H763zM32 145h20v-8h31v-12h34v9h19v11h20v8H32z" fill="#6d437e"/>
+  <path d="M10 232h55v-17h64v15h50v-15h67v17h72v-14h56v13h78v13h74v-17h61v-15h70v17h64v-22h67v7h71v13h90v69H10z" fill="#734986"/>
+  <path d="M10 254h29v-23h39v-14h33v18h30v44h44v-21h34v-12h37v27h70v-14h47v21h232v-20h46v-21h47v26h36v-35h38v-16h35v18h28v37h28v-19h33v-22h52v68H10z" fill="#21142f"/>
+  <path d="M40 238h98v52H40zm151 26h63v25h-63zm462-18h43v44h-43zm81-9h94v55h-94zm164 3h47v50h-47z" fill="url(#windows)"/>
+  <g text-anchor="middle">
+    <text x="480" y="74" fill="#c7a2e5" font-family="monospace" font-size="18" letter-spacing="3">@fakiah03</text>
+    <text x="480" y="133" fill="#fbecff" font-family="monospace" font-size="55" font-weight="bold">SITI NORUFAKIAH</text>
+    <text x="480" y="165" fill="#e0b9f3" font-family="monospace" font-size="21">Computer Science · UiTM Machang</text>
+    <rect x="211" y="181" width="538" height="34" rx="5" fill="#21142f" stroke="#926aa5"/>
+    <text x="480" y="204" fill="#fae6ff" font-family="monospace" font-size="17">Web Development / Databases / Python Automation</text>
   </g>
 </svg>
