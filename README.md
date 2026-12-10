@@ -1,40 +1,16 @@
 <div align="center">
+  <img src="./assets/profile-banner.svg" alt="Siti Norufakiah · Computer Science student at UiTM Machang" width="100%" />
 
-  <!-- ₊˚⊹♡ CUSTOM LAVENDER HEADER BANNER ♡⊹˚₊ -->
-  <!-- Note: You can use either ./assets/lavender-header-banner.jpg (Illustrated Anime/Lo-Fi Banner)
-       or ./assets/banner-animated.svg (Animated Vector SVG Banner) -->
-  <img src="./assets/lavender-header-banner.jpg" alt="Fakiah — Cute Lavender Developer Header Banner" width="100%" />
+  <h3>I build web apps for everyday workflows.</h3>
+  <p>I enjoy building full-stack systems, designing MySQL databases, and using Python to automate repetitive work.</p>
 
-  <br/><br/>
-
-  <sub>✦ . 　⁺ 　 . ✦ 　₊˚⊹♡  Fakiah · Computer Science student at UiTM Machang  ♡⊹˚₊　 ✦ . 　⁺ 　 . ✦</sub>
-
-  <!-- ₊˚⊹♡ ANIMATED TYPING INTRODUCTION ♡⊹˚₊ -->
-  <p align="center">
-    <a href="https://fakiah03.github.io/">
-      <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&height=55&lines=building+little+things+with+big+dreams+%E2%99%A1;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%B7;Coding%2C+creating+%26+learning+one+commit+at+a+time+%E2%9C%A6;Turning+ideas+into+little+digital+creations+%E2%98%81%EF%B8%8F" alt="Animated Typing Introduction" />
-    </a>
+  <p>
+    <a href="https://fakiah03.github.io/"><img src="https://img.shields.io/badge/Explore_my_portfolio-%E2%86%97-DBC5FF?style=for-the-badge&amp;labelColor=DBC5FF" alt="Explore my portfolio" /></a>
   </p>
-
-  <!-- ₊˚⊹♡ QUICK NAVIGATION & SOCIAL PILLS ♡⊹˚₊ -->
-  <p align="center">
-    <a href="https://fakiah03.github.io/">
-      <img src="https://img.shields.io/badge/🌷_Portfolio-EDE4FF?style=for-the-badge&logoColor=29243A&labelColor=C8B6F0&color=EDE4FF" alt="Portfolio Website" />
-    </a>
-    <a href="https://linkedin.com/in/siti-norufakiah">
-      <img src="https://img.shields.io/badge/💜_LinkedIn-C8B6F0?style=for-the-badge&logo=linkedin&logoColor=29243A&labelColor=A78BFA&color=EDE4FF" alt="LinkedIn" />
-    </a>
-    <a href="mailto:fakiahadnan@gmail.com">
-      <img src="https://img.shields.io/badge/✉️_Email_Me-FFF0F6?style=for-the-badge&logo=gmail&logoColor=7C3AED&labelColor=EDE4FF&color=FFF0F6" alt="Email" />
-    </a>
-    <a href="https://github.com/fakiah03">
-      <img src="https://img.shields.io/badge/✨_GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=29243A&color=7C3AED" alt="GitHub" />
-    </a>
-  </p>
-
-  <img src="./assets/divider-sparkle.svg" alt="Sparkle Divider" width="100%" />
-
+  <p><a href="https://linkedin.com/in/siti-norufakiah">LinkedIn</a> · <a href="mailto:fakiahadnan@gmail.com">Email</a></p>
 </div>
+
+---
 
 ## ₊˚⊹♡ 📂 Featured Projects ♡⊹˚₊
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title description">
+  <title id="title">Siti Norufakiah</title>
+  <desc id="description">Computer Science student at UiTM Machang. Web development, databases, and automation.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#161223"/>
+      <stop offset="1" stop-color="#251738"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#b79afa" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="258" rx="23" fill="url(#background)" stroke="#57436f" stroke-width="2"/>
+  <rect x="2" y="2" width="956" height="256" rx="22" fill="url(#dots)"/>
+  <path d="M54 47h50" stroke="#c8aaff" stroke-width="4" stroke-linecap="round"/>
+  <text x="52" y="85" fill="#d3bcff" font-family="monospace" font-size="17" letter-spacing="2">@FAKIAH03</text>
+  <text x="49" y="151" fill="#faf5ff" font-family="system-ui, sans-serif" font-weight="750" font-size="62">Siti Norufakiah</text>
+  <text x="53" y="190" fill="#e0d4ee" font-family="system-ui, sans-serif" font-size="24">Computer Science · UiTM Machang</text>
+  <text x="53" y="225" fill="#cfb5f5" font-family="monospace" font-size="16">Web development / Databases / Automation</text>
+  <g transform="translate(669 63)">
+    <rect width="234" height="140" rx="15" fill="#191325" stroke="#715791"/>
+    <path d="M0 34h234" stroke="#513b69"/>
+    <circle cx="18" cy="17" r="3.5" fill="#f3bddf"/>
+    <circle cx="32" cy="17" r="3.5" fill="#c9a8fd"/>
+    <circle cx="46" cy="17" r="3.5" fill="#9f88ce"/>
+    <g font-family="monospace" font-size="19">
+      <text x="19" y="66" fill="#d3bcff">$ stack</text>
+      <text x="19" y="96" fill="#faf5ff">PHP · MySQL</text>
+      <text x="19" y="121" fill="#faf5ff">JavaScript · Python</text>
+    </g>
+  </g>
+</svg>
