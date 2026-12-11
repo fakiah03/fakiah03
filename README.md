@@ -31,16 +31,27 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
 
 ## 📂 Featured Projects
 
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>CAMPUS PARCEL MANAGEMENT</strong></sub>
+      <h3>Masmed Parcel Hub</h3>
+      <p>Helps campus staff register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/fakiah03/masmed_parcel_hub"><strong>View repository ↗</strong></a></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>MASMED PARCEL HUB / STAFF DASHBOARD</code></p>
+      <a href="./assets/masmed-parcel-dashboard.png">
+        <img src="./assets/masmed-parcel-dashboard.png" width="100%" alt="Masmed Parcel Hub staff dashboard showing parcel counts, available lockers, pending payments, and collection actions" />
+      </a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://github.com/fakiah03/masmed_parcel_hub"><img src="./assets/project-masmed.svg" width="48%" alt="View Masmed Parcel Hub code · Campus parcel tracking and QR pickups · PHP, MySQL, JavaScript" /></a>
   <a href="https://github.com/fakiah03/dreambound-bookstore"><img src="./assets/project-dreambound.svg" width="48%" alt="View Dreambound Bookstore code · Book catalog, shopping cart, and order tools · PHP, MySQL, JavaScript" /></a>
 </p>
-
-<details>
-  <summary><strong>📦 Masmed Parcel Hub · Staff dashboard</strong></summary>
-  <p>Staff can register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
-  <img src="./assets/masmed-parcel-dashboard.png" alt="Masmed Parcel Hub staff dashboard" width="100%" />
-</details>
 
 <details>
   <summary><strong>📚 Dreambound Bookstore · Storefront</strong></summary>
@@ -57,14 +68,8 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
 
 <div align="center">
   <h2>₊˚⊹♡ 📊 GitHub Diary &amp; Statistics ♡⊹˚₊</h2>
-  <sub>୨୧ Tracking my commits, languages &amp; coding consistency ୨୧</sub>
+  <sub>୨୧ Tracking my contributions &amp; coding streak ୨୧</sub>
   <br/><br/>
-
-  <!-- GitHub Stats & Top Languages Cards (Coordinated Lavender Palette) -->
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=fakiah03&show_icons=true&bg_color=29243A&title_color=EDE4FF&text_color=C8B6F0&icon_color=A78BFA&border_color=7C3AED&border_radius=16" alt="Fakiah's GitHub Stats" height="175" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakiah03&layout=compact&bg_color=29243A&title_color=EDE4FF&text_color=C8B6F0&border_color=7C3AED&border_radius=16" alt="Fakiah's Most Used Languages" height="175" />
-  </p>
 
   <!-- GitHub Streak Card -->
   <p align="center">
