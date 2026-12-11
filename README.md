@@ -49,6 +49,50 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>CRM &amp; SALES ANALYTICS · INTERNSHIP</strong></sub>
+      <h3>In-House CRM System</h3>
+      <p>Tracks multi-channel sales KPIs, repeat buyer ratios, customer follow-up queues, and WhatsApp broadcast campaign performance.</p>
+      <p><code>PHP</code> <code>Python</code> <code>MySQL</code> <code>JavaScript</code></p>
+      <p><sub><em>Private · Industry Project (Demo Data)</em></sub></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>IN-HOUSE CRM / OPERATIONS DASHBOARD</code></p>
+      <a href="./assets/crm-dashboard.png">
+        <img src="./assets/crm-dashboard.png" width="100%" alt="In-House CRM operations and sales analytics dashboard showing KPI metrics, multi-channel sales breakdown, and top packages" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>HOMESTAY BOOKING · INTERNSHIP</strong></sub>
+      <h3>The Rise by Addar</h3>
+      <p>Luxury private villa homestay platform with interactive date availability search, seasonal offers, and online reservation checkout.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>Payment API</code></p>
+      <p><sub><em>Private · Industry Project</em></sub></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>THE RISE BY ADDAR / HOMEPAGE</code></p>
+      <a href="./assets/the-rise-homepage.png">
+        <img src="./assets/the-rise-homepage.png" width="100%" alt="The Rise by Addar luxury private villa homepage with live check-in and check-out booking bar" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>🏡 The Rise by Addar · Interactive Booking &amp; Pricing Flow</strong></summary>
+  <p>Guests can pick eligible offer dates, view automatic savings breakdowns, and confirm reservations online.</p>
+  <img src="./assets/the-rise-booking.png" alt="The Rise by Addar interactive booking calendar and live price breakdown" width="100%" />
+</details>
+
+<br/>
+
 <p align="center">
   <a href="https://github.com/fakiah03/dreambound-bookstore"><img src="./assets/project-dreambound.svg" width="48%" alt="View Dreambound Bookstore code · Book catalog, shopping cart, and order tools · PHP, MySQL, JavaScript" /></a>
 </p>
