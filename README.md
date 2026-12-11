@@ -1,6 +1,7 @@
 <div align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Siti Norufakiah · Computer Science at UiTM Machang · Web Development, Databases, Python Automation" />
   <p>
+    <img src="https://img.shields.io/badge/Role-IT_%26_AI_Operations_Intern-D9B0F9?style=flat-square&amp;labelColor=251831" alt="Role: IT and AI Operations Intern" />
     <img src="https://img.shields.io/badge/Computer_Science-UiTM_Machang-C29AE6?style=flat-square&amp;labelColor=251831" alt="Computer Science at UiTM Machang" />
     <img src="https://img.shields.io/badge/Focus-Full--Stack_Web_Development-C29AE6?style=flat-square&amp;labelColor=251831" alt="Focus: Full-stack web development" />
   </p>
@@ -15,7 +16,7 @@
 
 I'm Siti Norufakiah, a Computer Science Diploma student at UiTM Machang. I build web apps for everyday workflows, from campus parcel collection to browsing and ordering books.
 
-I enjoy designing MySQL databases and using Python to automate repetitive work. During my internship, I helped migrate Excel data to MySQL and explored CRM follow-ups and checkout flows for a homestay booking platform.
+I enjoy designing MySQL databases and using Python to automate repetitive work. As an **IT & AI Operations Intern** at ADDAR Global Sdn Bhd, I helped migrate Excel data to MySQL and worked on CRM follow-ups, AI-assisted workflows, and checkout flows for a homestay booking platform.
 
 ## 🛠 Tech Stack
 
@@ -209,7 +210,7 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>☁️ Real-World Exploration (Internship Chapter)</h4>
+      <h4>☁️ IT &amp; AI Operations Intern (ADDAR Global Sdn Bhd)</h4>
       <ul>
         <li>✨ Assisted with <b>Excel-to-MySQL database migration</b> using Python scripts and local database environments (Laragon).</li>
         <li>✨ Explored <b>CRM system development</b> and customer follow-up workflow logic.</li>
