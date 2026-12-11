@@ -34,24 +34,6 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
 <table>
   <tr>
     <td width="34%" valign="top">
-      <sub><strong>CAMPUS PARCEL MANAGEMENT</strong></sub>
-      <h3>Masmed Parcel Hub</h3>
-      <p>Helps campus staff register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
-      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
-      <p><a href="https://github.com/fakiah03/masmed_parcel_hub"><strong>View repository ↗</strong></a></p>
-    </td>
-    <td width="66%" valign="top">
-      <p><code>MASMED PARCEL HUB / STAFF DASHBOARD</code></p>
-      <a href="./assets/masmed-parcel-dashboard.png">
-        <img src="./assets/masmed-parcel-dashboard.png" width="100%" alt="Masmed Parcel Hub staff dashboard showing parcel counts, available lockers, pending payments, and collection actions" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="34%" valign="top">
       <sub><strong>CRM &amp; SALES ANALYTICS · INTERNSHIP</strong></sub>
       <h3>In-House CRM System</h3>
       <p>Tracks multi-channel sales KPIs, repeat buyer ratios, customer follow-up queues, and WhatsApp broadcast campaign performance.</p>
@@ -93,15 +75,77 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/fakiah03/dreambound-bookstore"><img src="./assets/project-dreambound.svg" width="48%" alt="View Dreambound Bookstore code · Book catalog, shopping cart, and order tools · PHP, MySQL, JavaScript" /></a>
-</p>
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>PAYROLL ANALYTICS &amp; ML</strong></sub>
+      <h3>PayLens AI</h3>
+      <p>Intelligent payroll automation and analytics platform featuring ML anomaly detection, department cost tracking, and time-series payroll forecasting.</p>
+      <p><code>Python</code> <code>Machine Learning</code> <code>Full-Stack</code></p>
+      <p><a href="https://github.com/fakiah03/PayLens-AI-Payroll-Analytics-Platform"><strong>View repository ↗</strong></a></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>PAYLENS AI / EXECUTIVE PAYROLL OVERVIEW</code></p>
+      <a href="./assets/paylens-ai.png">
+        <img src="./assets/paylens-ai.png" width="100%" alt="PayLens AI Executive Payroll Overview dashboard showing payroll expenses, ML anomaly alerts, monthly trends, and department cost breakdown" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<details>
-  <summary><strong>📚 Dreambound Bookstore · Storefront</strong></summary>
-  <p>Readers can browse books and place orders. The management dashboard handles the catalog, customers, and orders.</p>
-  <img src="./assets/dreambound-bookstore.png" alt="Dreambound Bookstore homepage" width="100%" />
-</details>
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>CYBERSECURITY &amp; ML</strong></sub>
+      <h3>PhishGuard AI</h3>
+      <p>Machine-learning powered phishing defense suite that scans URLs, emails, and messages to classify threats and visualize risk distributions in real time.</p>
+      <p><code>Python</code> <code>Scikit-Learn</code> <code>Flask</code> <code>SQLite</code></p>
+      <p><a href="https://github.com/fakiah03/PhishGuard-AI-Phishing-Detection-System"><strong>View repository ↗</strong></a></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>PHISHGUARD AI / SECURITY OPERATIONS OVERVIEW</code></p>
+      <a href="./assets/phishguard-ai.png">
+        <img src="./assets/phishguard-ai.png" width="100%" alt="PhishGuard AI Security Operations Overview showing URL, email, and message scanners, weekly scanning trends, and threat risk distribution" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>E-COMMERCE WEB APP</strong></sub>
+      <h3>Dreambound Bookstore</h3>
+      <p>Online bookstore platform where readers browse catalogs and place orders, paired with an admin dashboard for inventory, customers, and order tracking.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/fakiah03/dreambound-bookstore"><strong>View repository ↗</strong></a></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>DREAMBOUND BOOKSTORE / STOREFRONT</code></p>
+      <a href="./assets/dreambound-bookstore.png">
+        <img src="./assets/dreambound-bookstore.png" width="100%" alt="Dreambound Bookstore storefront homepage" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <sub><strong>CAMPUS PARCEL MANAGEMENT</strong></sub>
+      <h3>Masmed Parcel Hub</h3>
+      <p>Helps campus staff register and track parcels, check locker availability, and confirm pickups by scanning a QR code.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/fakiah03/masmed_parcel_hub"><strong>View repository ↗</strong></a></p>
+    </td>
+    <td width="66%" valign="top">
+      <p><code>MASMED PARCEL HUB / STAFF DASHBOARD</code></p>
+      <a href="./assets/masmed-parcel-dashboard.png">
+        <img src="./assets/masmed-parcel-dashboard.png" width="100%" alt="Masmed Parcel Hub staff dashboard showing parcel counts, available lockers, pending payments, and collection actions" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 [English Flashcard](https://github.com/fakiah03/english-flashcard) · [TaskMaster To-Do](https://github.com/fakiah03/todo-app)
 
