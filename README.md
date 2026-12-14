@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/lavender-developer-cat-banner.png" width="100%" alt="Siti Norufakiah Adnan · Software Developer &amp; Data Analyst · Build · Analyse · Create" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Siti Norufakiah · Computer Science at UiTM Machang · Web Development, Databases, Python Automation" />
   <p>
     <img src="https://img.shields.io/badge/Role-IT_%26_AI_Operations_Intern-D9B0F9?style=flat-square&amp;labelColor=251831" alt="Role: IT and AI Operations Intern" />
     <img src="https://img.shields.io/badge/Computer_Science-UiTM_Machang-C29AE6?style=flat-square&amp;labelColor=251831" alt="Computer Science at UiTM Machang" />
@@ -188,37 +188,84 @@ I enjoy designing MySQL databases and using Python to automate repetitive work. 
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
-<!--                     📔 12. LITTLE CODING DIARY & CONNECT                  -->
+<!--                ✨ 12. ACHIEVEMENTS & HIGHLIGHTS (DIARY LOG)               -->
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <h2>₊˚⊹♡ 📔 Little Coding Diary ♡⊹˚₊</h2>
-  <sub>
-    My UiTM chapter (Computer Science at UiTM Machang) · Made my first web apps! (MASMED Parcel Hub &amp; Dreambound Bookstore) · Intern life at ADDAR (CRM, data &amp; booking flows)
-  </sub>
-  <br/><br/>
+  <h2>₊˚⊹♡ 📔 My Coding Journey &amp; Milestones ♡⊹˚₊</h2>
+  <sub>୨୧ Little chapters from my development notebook ୨୧</sub>
+</div>
 
-  <img
-    src="./assets/little-coding-diary.png"
-    width="100%"
-    alt="Little Coding Diary scrapbook page with pastel lavender cats, washi tape, paw prints, and three sticky notes: My UiTM chapter — Computer Science at UiTM Machang; Made my first web apps! — MASMED Parcel Hub and Dreambound Bookstore; Intern life at ADDAR — CRM, data and booking flows; followed by a Come say hi! speech bubble and a sleeping lavender cat beside a paw-print mug."
-  />
+<br/>
 
-  <br/><br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌷 Milestones &amp; What I've Built</h4>
+      <ul>
+        <li>✅ Started my <b>Diploma in Computer Science</b> journey at UiTM Machang and discovered a love for software building.</li>
+        <li>✅ Designed &amp; built full CRUD web applications using <b>PHP, MySQL, HTML5, CSS3 &amp; JavaScript</b>.</li>
+        <li>✅ Created practical student &amp; e-commerce systems including a <b>Campus Parcel Management Hub</b> and an <b>Online Bookstore</b>.</li>
+        <li>✅ Built interactive browser tools like an <b>English Flashcard App</b> and a <b>To-Do Manager</b>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>☁️ IT &amp; AI Operations Intern (ADDAR Global Sdn Bhd)</h4>
+      <ul>
+        <li>✨ Assisted with <b>Excel-to-MySQL database migration</b> using Python scripts and local database environments (Laragon).</li>
+        <li>✨ Explored <b>CRM system development</b> and customer follow-up workflow logic.</li>
+        <li>✨ Practiced integrating local payment gateway workflows and booking interfaces for a <b>Homestay Booking System</b>.</li>
+        <li>🌱 Continuing to practice clean code, database design, and modern web development every day!</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
+<br/>
+
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<!--                         💭 13. DEVELOPER QUOTE                            -->
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+  <img src="./assets/quote-card.svg" alt="Every little commit is a step closer to the developer I want to become." width="92%" />
+</div>
+
+<br/>
+
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<!--                      💌 15. SOCIAL & CONTACT SECTION                      -->
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+  <h2>₊˚⊹♡ 💌 Let's Connect &amp; Say Hi! ♡⊹˚₊</h2>
+  <p>
+    I'm always happy to connect with fellow students, developers, mentors and recruiters.<br/>
+    Whether it's about <b>internships, junior developer opportunities, or web development</b>, feel free to reach out! 🌷
+  </p>
+
+  <!-- Replace any placeholder URLs below if your handles change -->
   <p align="center">
-    <a href="https://fakiah03.github.io/">
-      <img src="https://img.shields.io/badge/%E2%99%A1-Portfolio-F3EAFF?style=for-the-badge&amp;labelColor=D8C2F8" alt="Portfolio — fakiah03.github.io" />
+    <a href="https://github.com/fakiah03">
+      <img src="https://img.shields.io/badge/GitHub-@fakiah03-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=29243A" alt="GitHub: @fakiah03" />
     </a>
-    &nbsp;
     <a href="https://linkedin.com/in/siti-norufakiah">
-      <img src="https://img.shields.io/badge/%E2%99%A1-LinkedIn-FFF0F6?style=for-the-badge&amp;labelColor=E5C8F5" alt="LinkedIn — Siti Norufakiah" />
+      <img src="https://img.shields.io/badge/LinkedIn-Siti_Norufakiah-A78BFA?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=29243A" alt="LinkedIn: Siti Norufakiah" />
     </a>
-    &nbsp;
     <a href="mailto:fakiahadnan@gmail.com">
-      <img src="https://img.shields.io/badge/%E2%99%A1-Email-F3EAFF?style=for-the-badge&amp;labelColor=D8C2F8" alt="Email — fakiahadnan@gmail.com" />
+      <img src="https://img.shields.io/badge/Email-fakiahadnan@gmail.com-C8B6F0?style=for-the-badge&logo=gmail&logoColor=29243A&labelColor=29243A" alt="Email: fakiahadnan@gmail.com" />
+    </a>
+    <a href="https://fakiah03.github.io/">
+      <img src="https://img.shields.io/badge/Portfolio-fakiah03.github.io-FFF0F6?style=for-the-badge&logo=googlechrome&logoColor=7C3AED&labelColor=7C3AED" alt="Portfolio: fakiah03.github.io" />
     </a>
   </p>
 
-  <sub><i>🐾 Thanks for flipping through my little coding diary — come say hi anytime! ♡</i></sub>
+  <br/>
+
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <!--                              🌙 17. FOOTER                                 -->
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+
+  <img src="./assets/footer-banner.svg" alt="Thanks for stopping by my little coding space! Keep creating, keep learning and keep growing." width="100%" />
+
 </div>
