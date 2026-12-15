@@ -4,7 +4,7 @@
 
 **I build web apps and automate data workflows.** I’m a Computer Science diploma student at UiTM Machang, and I like building tools people can use to get everyday work done.
 
-[Portfolio](https://fakiah03.github.io/) · <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/icon-linkedin.png" width="18" height="18" align="absmiddle" alt=""> LinkedIn</a> · [Email](mailto:fakiahadnan@gmail.com)
+<a href="https://fakiah03.github.io/"><img src="./assets/icon-portfolio.svg" width="16" height="16" align="absmiddle" alt=""> Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/icon-linkedin.svg" width="16" height="16" align="absmiddle" alt=""> LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:fakiahadnan@gmail.com"><img src="./assets/icon-email.svg" width="16" height="16" align="absmiddle" alt=""> Email</a>
 
 ## <img src="./assets/icon-highlights.png" width="20" height="20" alt=""> Highlights
 
@@ -79,4 +79,4 @@ _Internship project · Private code · Demo data_
 
 I’m open to junior Software Developer and Data Analyst roles from March 2027.
 
-[Portfolio](https://fakiah03.github.io/) · <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/icon-linkedin.png" width="18" height="18" align="absmiddle" alt=""> LinkedIn</a> · [Email](mailto:fakiahadnan@gmail.com)
+<a href="https://fakiah03.github.io/"><img src="./assets/icon-portfolio.svg" width="16" height="16" align="absmiddle" alt=""> Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/icon-linkedin.svg" width="16" height="16" align="absmiddle" alt=""> LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:fakiahadnan@gmail.com"><img src="./assets/icon-email.svg" width="16" height="16" align="absmiddle" alt=""> Email</a>
