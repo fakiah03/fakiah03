@@ -24,18 +24,15 @@
 
 </div>
 
-## <img src="./assets/icon-highlights.png" width="20" height="20" alt=""> Highlights
+## <img src="./assets/icon-experience.png" width="20" height="20" align="absmiddle" alt=""> Experience
 
-- Helped migrate Excel records to MySQL using Python at ADDAR Global.
-- Worked on sales reporting, customer follow-ups, and WhatsApp campaign analytics in an internal CRM.
-- Worked on the booking and checkout flow for THE RISE BY ADDAR.
+**IT & AI Operations Intern — ADDAR Global Sdn. Bhd. (Addar Beauty)** · *Sep 2026 – Feb 2027*
 
-## <img src="./assets/icon-experience.png" width="20" height="20" alt=""> Experience
-
-**IT & AI Operations Intern** · ADDAR Global Sdn Bhd<br>
-September 2026 to February 2027
-
-Worked on the internal CRM, sales reporting, and the booking platform alongside the IT team.
+- **Database Migration & Python ETL:** Migrated legacy customer records from Excel to MySQL using custom Python ETL scripts and synced cloud data (DigitalOcean) with localhost MySQL for the internal CRM.
+- **In-House CRM & Campaign Analytics:** Developed internal CRM workflows for sales reporting, SOP-driven customer follow-ups, and automated WhatsApp broadcast tracking (delivery, response, and failure diagnostics).
+- **CRM Automation & Conversational AI:** Designed multi-branched First-Time Buyer (FTB) feedback workflows in SleekFlow Flow Builder and collaborated with an AI developer to integrate conversational AI models.
+- **Booking & Checkout Platform (THE RISE BY ADDAR):** Built the homestay reservation interface with interactive date availability, dynamic offer pricing, and local payment gateway integration (ToyyibPay & Billplz).
+- **Web Infrastructure Evaluation:** Assessed web hosting providers, domain/DNS setups, uptime SLAs, and SSL security to recommend cost-effective production environments.
 
 ## Selected Projects
 
