@@ -71,24 +71,26 @@ _Internship project · Private code · Demo data_
 
 ## Toolkit
 
-`PHP` · `Python` · `MySQL` · `JavaScript` · `HTML` · `CSS` · `Git`
+<p>
+  <img src="https://skillicons.dev/icons?i=php,py,mysql,js,html,css,git,github,vscode,postman&amp;theme=dark" alt="PHP, Python, MySQL, JavaScript, HTML, CSS, Git, GitHub, VS Code, and Postman">
+</p>
 
 ## GitHub Activity
 
-
 <p align="center">
   <a href="https://github.com/fakiah03">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=fakiah03&amp;bg_color=171420&amp;color=E9DCF4&amp;line=BFA0ED&amp;point=E9DCF4&amp;area=true&amp;area_color=664E8D&amp;hide_border=true" width="100%" alt="Fakiah’s GitHub contribution activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fakiah03/fakiah03/output/github-contribution-grid-snake-dark.svg">
+      <img src="https://raw.githubusercontent.com/fakiah03/fakiah03/output/github-contribution-grid-snake.svg" width="100%" alt="Animated lavender snake on Fakiah’s GitHub contribution grid">
+    </picture>
   </a>
 </p>
 
-<details>
-  <summary>Lavender contribution snake</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fakiah03/fakiah03/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/fakiah03/fakiah03/output/github-contribution-grid-snake.svg" alt="Animated snake on Fakiah’s contribution grid">
-  </picture>
-</details>
+<p align="center">
+  <a href="https://github.com/fakiah03">
+    <img src="https://streak-stats.demolab.com?user=fakiah03&amp;background=151122&amp;border=392B56&amp;stroke=BFA0ED&amp;ring=C9A8F8&amp;fire=EFE4FF&amp;currStreakNum=FFFFFF&amp;sideNums=EFE4FF&amp;currStreakLabel=C9A8F8&amp;sideLabels=C9A8F8&amp;dates=9E82CC&amp;border_radius=12" alt="Fakiah’s GitHub contribution streak">
+  </a>
+</p>
 
 ## Contact
 
