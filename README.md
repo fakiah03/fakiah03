@@ -1,18 +1,18 @@
 <h1>
-  <img src="./assets/terminal-profile-banner.png" width="100%" alt="Siti Norufakiah Adnan, Software Developer and Data Analyst">
+  <img src="./assets/lavender-developer-cat-banner.png" width="100%" alt="Siti Norufakiah Adnan, Software Developer and Data Analyst, with a lavender cat at a laptop">
 </h1>
 
 **I build web apps and automate data workflows.** I’m a Computer Science diploma student at UiTM Machang, and I like building tools people can use to get everyday work done.
 
 [Portfolio](https://fakiah03.github.io/) · [LinkedIn](https://linkedin.com/in/siti-norufakiah) · [Email](mailto:fakiahadnan@gmail.com)
 
-## Highlights
+## <img src="./assets/icon-highlights.png" width="20" height="20" alt=""> Highlights
 
 - Helped migrate Excel records to MySQL using Python at ADDAR Global.
 - Worked on sales reporting, customer follow-ups, and WhatsApp campaign analytics in an internal CRM.
 - Worked on the booking and checkout flow for THE RISE BY ADDAR.
 
-## Experience
+## <img src="./assets/icon-experience.png" width="20" height="20" alt=""> Experience
 
 **IT & AI Operations Intern** · ADDAR Global Sdn Bhd<br>
 September 2026 to February 2027
