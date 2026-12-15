@@ -2,9 +2,27 @@
   <img src="./assets/lavender-developer-cat-banner.png" width="100%" alt="Siti Norufakiah Adnan, Software Developer and Data Analyst, with a lavender cat at a laptop">
 </h1>
 
-**I build web apps and automate data workflows.** I’m a Computer Science diploma student at UiTM Machang, and I like building tools people can use to get everyday work done.
+<div align="center">
 
-<a href="https://fakiah03.github.io/"><img src="./assets/icon-portfolio.svg" width="16" height="16" align="absmiddle" alt=""> Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/icon-linkedin.svg" width="16" height="16" align="absmiddle" alt=""> LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:fakiahadnan@gmail.com"><img src="./assets/icon-email.svg" width="16" height="16" align="absmiddle" alt=""> Email</a>
+<h3>Building web apps, automating data workflows, and crafting practical tools.</h3>
+
+<p>
+  Computer Science diploma student at UiTM Machang focused on full-stack web development, MySQL databases, Python automation, and AI operations.
+</p>
+
+<p>
+  <a href="https://fakiah03.github.io/"><img src="./assets/btn-portfolio-cta.svg" alt="Explore My Portfolio" height="42"></a>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+  &nbsp;
+  <a href="mailto:fakiahadnan@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40"></a>
+  &nbsp;
+  <a href="https://fakiah03.github.io/"><img src="./assets/btn-site-pill.svg" alt="fakiah03.github.io" height="40"></a>
+</p>
+
+</div>
 
 ## <img src="./assets/icon-highlights.png" width="20" height="20" alt=""> Highlights
 
@@ -77,6 +95,16 @@ _Internship project · Private code · Demo data_
 
 ## Contact
 
-I’m open to junior Software Developer and Data Analyst roles from March 2027.
+<div align="center">
 
-<a href="https://fakiah03.github.io/"><img src="./assets/icon-portfolio.svg" width="16" height="16" align="absmiddle" alt=""> Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/icon-linkedin.svg" width="16" height="16" align="absmiddle" alt=""> LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:fakiahadnan@gmail.com"><img src="./assets/icon-email.svg" width="16" height="16" align="absmiddle" alt=""> Email</a>
+<p>I’m open to junior Software Developer and Data Analyst roles from March 2027.</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/siti-norufakiah-a-2b0b46335"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+  &nbsp;
+  <a href="mailto:fakiahadnan@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="40"></a>
+  &nbsp;
+  <a href="https://fakiah03.github.io/"><img src="./assets/btn-site-pill.svg" alt="fakiah03.github.io" height="40"></a>
+</p>
+
+</div>
